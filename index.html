@@ -139,7 +139,9 @@
         .spelling-rules li { margin-bottom: 10px; }
         .quiz-options { list-style-type: none; padding-left: 0; }
         .quiz-options li { margin-bottom: 10px; padding: 5px; background: #fff; border-radius: 4px; }
-        
+        .exercise-list { list-style-type: decimal; padding-left: 20px; }
+        .exercise-list li { margin-bottom: 15px; }
+
         @media (max-width: 768px) {
             .container { padding: 15px; }
             table { font-size: 0.85em; }
@@ -541,13 +543,13 @@
             </p>
             <hr>
             <h5>Quiz</h5>
-            <p><strong>Based on the text, what is the narrator thinking of doing because of the situation at home?</strong></p>
+            <p><strong>Based on the text, what does the narrator thinking of doing because of the situation at home?</strong></p>
             <ul class="quiz-options">
-                <li>a) Helping their dad fix the television.</li>
-                <li>b) Asking their brother to stop playing video games.</li>
-                <li>c) Going outside to find a quieter place to study.</li>
-                <li>d) Eating the pancakes their mom is making.</li>
-                <li>e) Playing with the dog, Buster, on the rug.</li>
+                <li>A) Helping their dad fix the television.</li>
+                <li>B) Asking their brother to stop playing video games.</li>
+                <li>C) Going outside to find a quieter place to study.</li>
+                <li>D) Eating the pancakes their mom is making.</li>
+                <li>E) Playing with the dog, Buster, on the rug.</li>
             </ul>
         </div>
 
@@ -611,15 +613,57 @@
     </div>
 
     <script>
+        // Lógica de carregamento de vozes para compatibilidade mobile (Android/iOS)
+        let voices = [];
+        
+        function loadVoices() {
+            // Obtém a lista de vozes disponíveis no sistema
+            voices = window.speechSynthesis.getVoices();
+        }
+
+        // O evento onvoiceschanged é disparado quando a lista de vozes é carregada/alterada
+        if (window.speechSynthesis.onvoiceschanged !== undefined) {
+            window.speechSynthesis.onvoiceschanged = loadVoices;
+        }
+        
+        // Chamada inicial para tentar carregar vozes imediatamente
+        loadVoices();
+
         function playAudio(text) {
             if ('speechSynthesis' in window) {
+                // Interrompe qualquer fala em andamento para não sobrepor
                 window.speechSynthesis.cancel();
+                
                 const utterance = new SpeechSynthesisUtterance(text);
-                utterance.lang = 'en-US';
-                utterance.rate = 0.85;
+                utterance.rate = 0.85; // Velocidade um pouco mais lenta para didática
+                utterance.lang = 'en-US'; // Define o idioma base como fallback
+
+                // ESTRATÉGIA DE SELEÇÃO DE VOZ PARA MOBILE:
+                // 1. Tenta encontrar uma voz específica 'en-US' (Inglês Americano).
+                // 2. No Android, muitas vezes a voz se chama "Google US English" ou similar.
+                // 3. Se não achar US, tenta qualquer voz que comece com 'en' (Inglês Geral/Britânico).
+                
+                // Primeiro, garanta que temos vozes carregadas (caso o evento não tenha disparado antes)
+                if (voices.length === 0) {
+                    voices = window.speechSynthesis.getVoices();
+                }
+
+                const englishVoice = voices.find(voice => 
+                    voice.lang === 'en-US' && !voice.localService // Tenta priorizar vozes de alta qualidade (rede) se disponível, mas nem sempre funciona
+                ) || voices.find(voice => 
+                    voice.lang === 'en-US'
+                ) || voices.find(voice => 
+                    voice.lang.startsWith('en')
+                );
+
+                // Se encontrou uma voz compatível, atribui explicitamente
+                if (englishVoice) {
+                    utterance.voice = englishVoice;
+                }
+
                 window.speechSynthesis.speak(utterance);
             } else {
-                alert("Seu navegador não suporta a tecnologia de áudio.");
+                alert("Seu navegador não suporta a tecnologia de áudio. Tente usar o Chrome ou Safari atualizado.");
             }
         }
     </script>
