@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula 8: O Que Está Acontecendo Agora? – Presente Contínuo</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background-color: #f9f9f9;
+            color: #333;
+        }
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            background: #fff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+        h1, h2, h3, h4 { color: #2c3e50; }
+        h1 {
+            text-align: center;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 15px;
+            margin-bottom: 30px;
+            color: #2980b9;
+        }
+        h2 { border-left: 5px solid #3498db; padding-left: 10px; margin-top: 30px; }
+        
+        /* Navegação */
+        .nav-menu { text-align: center; margin: 20px 0; }
+        .btn-menu {
+            display: inline-block;
+            background-color: #34495e;
+            color: #ffffff;
+            padding: 10px 25px;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+        .btn-menu:hover { background-color: #2c3e50; transform: translateY(-2px); }
+
+        /* Caixas de Texto */
+        .theme-intro {
+            background-color: #eaf2f8;
+            border-left: 5px solid #3498db;
+            padding: 20px;
+            border-radius: 5px;
+            margin-bottom: 25px;
+        }
+        .nota-gramatical, .nota-dica, .secao-exercicios, .tarefa-extra, .secao-gabarito {
+            background-color: #fff;
+            border: 1px solid #e0e0e0;
+            border-left: 5px solid #f39c12;
+            padding: 20px;
+            margin: 25px 0;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.02);
+        }
+        .nota-dica { border-left-color: #16a085; background-color: #e8f8f5; }
+        .tarefa-extra { border-left-color: #9b59b6; background-color: #fbf6fd; }
+        .secao-gabarito { border-left-color: #2ecc71; background-color: #f0fff4; }
+
+        /* Tabelas */
+        .table-responsive-wrapper { overflow-x: auto; margin: 20px 0; }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 10px;
+            font-size: 0.95em;
+            background-color: #fff;
+        }
+        th, td {
+            border: 1px solid #dcdcdc;
+            padding: 12px;
+            text-align: left;
+            vertical-align: top;
+        }
+        th { background-color: #34495e; color: #fff; }
+        tr:nth-child(even) { background-color: #f8f9fa; }
+
+        /* Estilos de Texto e IPA */
+        code {
+            font-family: 'Consolas', 'Courier New', monospace;
+            background-color: #eee;
+            padding: 2px 5px;
+            border-radius: 3px;
+            color: #c0392b;
+            display: inline-block;
+            margin: 2px 0;
+        }
+        .ipa-phrase-block { display: block; margin-top: 5px; }
+        .character-portuguese-phonetics {
+            font-style: italic;
+            color: #27ae60;
+            display: block;
+            margin-top: 2px;
+            font-weight: 500;
+        }
+        .translation-line {
+            display: block;
+            font-weight: bold;
+            color: #444;
+            margin-bottom: 4px;
+            border-bottom: 1px dashed #ccc;
+            padding-bottom: 2px;
+        }
+        
+        /* Botões de Áudio */
+        .audio-link {
+            cursor: pointer;
+            border: none;
+            background: none;
+            font-size: 1.3em;
+            color: #3498db;
+            vertical-align: middle;
+            transition: transform 0.2s;
+        }
+        .audio-link:hover { transform: scale(1.2); color: #2980b9; }
+        
+        .example-word { font-weight: bold; color: #2980b9; }
+        .fill-in-blank {
+            display: inline-block;
+            width: 120px;
+            border-bottom: 2px solid #7f8c8d;
+            text-align: center;
+            color: #2980b9;
+            font-weight: bold;
+        }
+        
+        /* Listas */
+        ul.no-bullets { list-style-type: none; padding: 0; }
+        ul.no-bullets li { margin-bottom: 15px; padding-bottom: 10px; border-bottom: 1px solid #eee; }
+        .spelling-rules li { margin-bottom: 10px; }
+        .quiz-options { list-style-type: none; padding-left: 0; }
+        .quiz-options li { margin-bottom: 10px; padding: 5px; background: #fff; border-radius: 4px; }
+        
+        @media (max-width: 768px) {
+            .container { padding: 15px; }
+            table { font-size: 0.85em; }
+            th, td { padding: 8px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Menu Superior -->
+        <div class="nav-menu">
+            <a href="https://espaco-liberdade.github.io/inglesipa/" class="btn-menu">⬅ Voltar ao Menu</a>
+        </div>
+
+        <h1>Aula 8: O Que Está Acontecendo Agora? – Presente Contínuo<br>(What's Happening Now? – Present Continuous)</h1>
+
+        <div class="theme-intro">
+            <p>Bem-vindo(a) à Aula 8!</p>
+            <p>Hoje, vamos aprender a falar sobre ações que estão acontecendo <em>exatamente agora</em>, no momento da fala. Para isso, usaremos o <strong>Presente Contínuo (Present Continuous)</strong>. Nosso tema será <strong>Atividades em casa no momento da fala (cozinhando, limpando, assistindo TV, falando ao telefone)</strong>. Prepare-se para descrever o que está rolando ao seu redor!</p>
+        </div>
+
+        <h2>8. Ações em Andamento: O Presente Contínuo</h2>
+        <section id="present-continuous-intro">
+            <h3>8.1 Ações em Progresso: Usos do Presente Contínuo (Present Continuous)</h3>
+            <p>O <strong>Presente Contínuo (Present Continuous)</strong>, também conhecido como Presente Progressivo, é usado principalmente para descrever:</p>
+            <ul class="no-bullets">
+                <li>
+                    <strong>Ações acontecendo no momento da fala:</strong><br>
+                    Ex: I am <span class="example-word">talking</span> to you now. <button onclick="playAudio('I am talking to you now')" class="audio-link">🔊</button><br>
+                    Tradução: <strong>Eu estou falando com você agora.</strong><br>
+                    <code>/aɪ æm ˈtɔːkɪŋ tə juː naʊ/</code> <span class="character-portuguese-phonetics">(ÁI ÉM TÓ-kin tã IÚU NÁU)</span>
+                </li>
+                <li>
+                    <strong>Ações temporárias em torno do presente:</strong><br>
+                    Ex: She is <span class="example-word">studying</span> a lot for her exams this week. <button onclick="playAudio('She is studying a lot for her exams this week')" class="audio-link">🔊</button><br>
+                    Tradução: <strong>Ela está estudando muito para as provas dela esta semana.</strong><br>
+                    <code>/ʃiː ɪz ˈstʌdiɪŋ ə lɑːt fər hər ɪɡˈzæmz ðɪs wiːk/</code> <span class="character-portuguese-phonetics">(XÍI ÊZ STâ-di-in ã LÓT fór rãr eg-ZÉMZ DHÊS UÍIK)</span>
+                </li>
+                <li>
+                    <strong>Planos futuros definidos:</strong><br>
+                    Ex: We are <span class="example-word">traveling</span> to the beach next weekend. <button onclick="playAudio('We are traveling to the beach next weekend')" class="audio-link">🔊</button><br>
+                    Tradução: <strong>Nós vamos viajar para a praia no próximo fim de semana.</strong><br>
+                    <code>/wiː ɑːr ˈtrævlɪŋ tə ðə biːtʃ nekst ˈwiːkend/</code> <span class="character-portuguese-phonetics">(UÍI ÁR TRÉ-võ-lin tã dhã BÍITCH NÉKST UÍI-kend)</span>
+                </li>
+                <li>
+                    <strong>Situações em mudança:</strong><br>
+                    Ex: The weather is <span class="example-word">getting</span> colder. <button onclick="playAudio('The weather is getting colder')" class="audio-link">🔊</button><br>
+                    Tradução: <strong>O tempo está ficando mais frio.</strong><br>
+                    <code>/ðə ˈweðər ɪz ˈɡetɪŋ ˈkoʊldər/</code> <span class="character-portuguese-phonetics">(dhã UÉ-dhãr ÊZ GUÉ-rin CÔUL-dãr)</span>
+                </li>
+            </ul>
+        </section>
+
+        <section id="present-continuous-structure">
+            <h3>8.2 A Fórmula Mágica: Verbo "To Be" + Verbo Principal com "-ing"</h3>
+            <p><strong>Estrutura Afirmativa:</strong> Sujeito + Verbo "To Be" (am/is/are) + Verbo Principal-ING + Complemento.</p>
+            <div class="nota-dica">
+                <h4>Regras de Ortografia para Adicionar "-ing" (Spelling Rules):</h4>
+                <ul class="spelling-rules">
+                    <li><strong>Regra Geral:</strong> Adicionar "-ing". (talk → talking)</li>
+                    <li><strong>Verbos terminados em "-e" mudo:</strong> Remover "-e" e adicionar "-ing". (make → making)</li>
+                    <li><strong>CVC (Consoante-Vogal-Consoante) em sílaba tônica:</strong> Dobrar a última consoante. (run → running, begin → beginning)</li>
+                    <li><strong>Verbos terminados em "-ie":</strong> Trocar "-ie" por "-y". (lie → lying)</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="present-continuous-affirmative">
+            <h3>8.3 Afirmando o Agora</h3>
+            <div class="table-responsive-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th style="width: 50%;">Frase em Inglês</th>
+                            <th style="width: 50%;">Tradução, IPA & Simplificada</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>I <span class="example-word">am cooking</span> dinner now. <button onclick="playAudio('I am cooking dinner now')" class="audio-link">🔊</button></td>
+                            <td>
+                                <span class="translation-line">Eu estou cozinhando o jantar agora.</span>
+                                <code>/aɪ æm ˈkʊkɪŋ ˈdɪnər naʊ/</code><br>
+                                <span class="character-portuguese-phonetics">(ÁI ÉM CÚ-kin DÊ-nãr NÁU)</span>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>You <span class="example-word">are watching</span> TV. <button onclick="playAudio('You are watching TV')" class="audio-link">🔊</button></td>
+                            <td>
+                                <span class="translation-line">Você está assistindo TV.</span>
+                                <code>/juː ɑːr ˈwɑːtʃɪŋ ˌtiːˈviː/</code><br>
+                                <span class="character-portuguese-phonetics">(IÚU ÁR UÓ-tchin tíi-VÍI)</span>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>He <span class="example-word">is cleaning</span> his bedroom. <button onclick="playAudio('He is cleaning his bedroom')" class="audio-link">🔊</button></td>
+                            <td>
+                                <span class="translation-line">Ele está limpando o quarto dele.</span>
+                                <code>/hiː ɪz ˈkliːnɪŋ hɪz ˈbedruːm/</code><br>
+                                <span class="character-portuguese-phonetics">(RÍI ÊZ CLÍI-nin rêz BÉD-rúum)</span>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>She <span class="example-word">is talking</span> on the phone. <button onclick="playAudio('She is talking on the phone')" class="audio-link">🔊</button></td>
+                            <td>
+                                <span class="translation-line">Ela está falando ao telefone.</span>
+                                <code>/ʃiː ɪz ˈtɔːkɪŋ ɑːn ðə foʊn/</code><br>
+                                <span class="character-portuguese-phonetics">(XÍI ÊZ TÓ-kin ón dhã FÔUN)</span>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>It <span class="example-word">is sleeping</span> on the sofa. <button onclick="playAudio('It is sleeping on the sofa')" class="audio-link">🔊</button></td>
+                            <td>
+                                <span class="translation-line">Ele (o cão) está dormindo no sofá.</span>
+                                <code>/ɪt ɪz ˈsliːpɪŋ ɑːn ðə ˈsoʊfə/</code><br>
+                                <span class="character-portuguese-phonetics">(ÊT ÊZ SLÍI-pin ón dhã SÔU-fã)</span>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>We <span class="example-word">are listening</span> to music. <button onclick="playAudio('We are listening to music')" class="audio-link">🔊</button></td>
+                            <td>
+                                <span class="translation-line">Nós estamos ouvindo música.</span>
+                                <code>/wiː ɑːr ˈlɪsnɪŋ tə ˈmjuːzɪk/</code><br>
+                                <span class="character-portuguese-phonetics">(UÍI ÁR LÊS-nin tã MIÚ-zêk)</span>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>They <span class="example-word">are reading</span> books. <button onclick="playAudio('They are reading books')" class="audio-link">🔊</button></td>
+                            <td>
+                                <span class="translation-line">Eles estão lendo livros.</span>
+                                <code>/ðeɪ ɑːr ˈriːdɪŋ bʊks/</code><br>
+                                <span class="character-portuguese-phonetics">(DHÊI ÁR RÍI-din BÚKS)</span>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="present-continuous-negative">
+            <h3>8.4 Negando o Agora</h3>
+            <p><strong>Estrutura Negativa:</strong> Sujeito + Verbo "To Be" + NOT + Verbo-ING.</p>
+            <div class="table-responsive-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th style="width: 50%;">Frase em Inglês</th>
+                            <th style="width: 50%;">Tradução, IPA & Simplificada</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>I<span class="example-word">'m not watching</span> that show. <button onclick="playAudio('I\'m not watching that show')" class="audio-link">🔊</button></td>
+                            <td>
+                                <span class="translation-line">Eu não estou assistindo aquele programa.</span>
+                                <code>/aɪm nɑːt ˈwɑːtʃɪŋ ðæt ʃoʊ/</code><br>
+                                <span class="character-portuguese-phonetics">(ÁIM NÓT UÓ-tchin DHÉT XÔU)</span>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>You <span class="example-word">aren't listening</span> to me. <button onclick="playAudio('You aren\'t listening to me')" class="audio-link">🔊</button></td>
+                            <td>
+                                <span class="translation-line">Você não está me ouvindo.</span>
+                                <code>/juː ɑːrnt ˈlɪsnɪŋ tə miː/</code><br>
+                                <span class="character-portuguese-phonetics">(IÚU ÁRNT LÊS-nin tã MÍI)</span>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>He <span class="example-word">isn't cooking</span> right now. <button onclick="playAudio('He isn\'t cooking right now')" class="audio-link">🔊</button></td>
+                            <td>
+                                <span class="translation-line">Ele não está cozinhando agora.</span>
+                                <code>/hiː ˈɪznt ˈkʊkɪŋ raɪt naʊ/</code><br>
+                                <span class="character-portuguese-phonetics">(RÍI Ê-zãnt CÚ-kin RÁIT NÁU)</span>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>She <span class="example-word">isn't sleeping</span>; she's reading. <button onclick="playAudio('She isn\'t sleeping; she\'s reading')" class="audio-link">🔊</button></td>
+                            <td>
+                                <span class="translation-line">Ela não está dormindo; ela está lendo.</span>
+                                <code>/ʃiː ˈɪznt ˈsliːpɪŋ ʃiːz ˈriːdɪŋ/</code><br>
+                                <span class="character-portuguese-phonetics">(XÍI Ê-zãnt SLÍI-pin; XÍIZ RÍI-din)</span>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>We <span class="example-word">aren't working</span> now. <button onclick="playAudio('We aren\'t working now')" class="audio-link">🔊</button></td>
+                            <td>
+                                <span class="translation-line">Nós não estamos trabalhando agora.</span>
+                                <code>/wiː ɑːrnt ˈwɜːrkɪŋ naʊ/</code><br>
+                                <span class="character-portuguese-phonetics">(UÍI ÁRNT UÃR-kin NÁU)</span>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>They <span class="example-word">aren't cleaning</span> today. <button onclick="playAudio('They aren\'t cleaning today')" class="audio-link">🔊</button></td>
+                            <td>
+                                <span class="translation-line">Eles não estão limpando hoje.</span>
+                                <code>/ðeɪ ɑːrnt ˈkliːnɪŋ təˈdeɪ/</code><br>
+                                <span class="character-portuguese-phonetics">(DHÊI ÁRNT CLÍI-nin tã-DÊI)</span>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="present-continuous-interrogativa">
+            <h3>8.5 Perguntando Sobre o Agora</h3>
+            <p><strong>Estrutura:</strong> Verbo "To Be" + Sujeito + Verbo-ING?</p>
+            <div class="table-responsive-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th style="width: 50%;">Frase em Inglês</th>
+                            <th style="width: 50%;">Tradução, IPA & Simplificada</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><span class="example-word">Am</span> I <span class="example-word">talking</span> too much? <button onclick="playAudio('Am I talking too much?')" class="audio-link">🔊</button></td>
+                            <td>
+                                <span class="translation-line">Eu estou falando demais?</span>
+                                <code>/æm aɪ ˈtɔːkɪŋ tuː mʌtʃ/</code><br>
+                                <span class="character-portuguese-phonetics">(ÉM ÁI TÓ-kin TÚU MÂTCH?)</span>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><span class="example-word">Are</span> you <span class="example-word">using</span> this? <button onclick="playAudio('Are you using this?')" class="audio-link">🔊</button></td>
+                            <td>
+                                <span class="translation-line">Você está usando isto?</span>
+                                <code>/ɑːr juː ˈjuːzɪŋ ðɪs/</code><br>
+                                <span class="character-portuguese-phonetics">(ÁR IÚU IÚU-zin DHÊS?)</span>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><span class="example-word">Is</span> he <span class="example-word">watching</span> news? <button onclick="playAudio('Is he watching news?')" class="audio-link">🔊</button></td>
+                            <td>
+                                <span class="translation-line">Ele está assistindo ao noticiário?</span>
+                                <code>/ɪz hiː ˈwɑːtʃɪŋ nuːz/</code><br>
+                                <span class="character-portuguese-phonetics">(ÊZ RÍI UÓ-tchin NÚUZ?)</span>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><span class="example-word">Is</span> she <span class="example-word">cooking</span>? <button onclick="playAudio('Is she cooking?')" class="audio-link">🔊</button></td>
+                            <td>
+                                <span class="translation-line">Ela está cozinhando?</span>
+                                <code>/ɪz ʃiː ˈkʊkɪŋ/</code><br>
+                                <span class="character-portuguese-phonetics">(ÊZ XÍI CÚ-kin?)</span>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>What <span class="example-word">are</span> you <span class="example-word">doing</span>? <button onclick="playAudio('What are you doing?')" class="audio-link">🔊</button></td>
+                            <td>
+                                <span class="translation-line">O que você está fazendo?</span>
+                                <code>/wʌt ɑːr juː ˈduːɪŋ/</code><br>
+                                <span class="character-portuguese-phonetics">(UÓT ÁR IÚU DÚU-in?)</span>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="present-simple-vs-continuous">
+            <h3>8.6 Contraste: Presente Simples vs. Contínuo</h3>
+            <div class="table-responsive-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Situação</th>
+                            <th>Presente Simples (Rotina)</th>
+                            <th>Presente Contínuo (Agora)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Exemplo 1</strong></td>
+                            <td>
+                                I <span class="example-word">read</span> every night. <button onclick="playAudio('I read every night')" class="audio-link">🔊</button><br>
+                                <em>(Hábito)</em>
+                            </td>
+                            <td>
+                                I <span class="example-word">am reading</span> now. <button onclick="playAudio('I am reading now')" class="audio-link">🔊</button><br>
+                                <em>(Ação no momento)</em>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><strong>Exemplo 2</strong></td>
+                            <td>
+                                She <span class="example-word">works</span> at a hospital. <button onclick="playAudio('She works at a hospital')" class="audio-link">🔊</button><br>
+                                <em>(Fato permanente)</em>
+                            </td>
+                            <td>
+                                She <span class="example-word">is working</span> from home. <button onclick="playAudio('She is working from home')" class="audio-link">🔊</button><br>
+                                <em>(Temporário)</em>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="nota-dica">
+                <h4>Atenção: Verbos de Estado</h4>
+                <p>Verbos como <strong>like, love, want, need, know, have (posse)</strong> geralmente NÃO são usados no Presente Contínuo.</p>
+                <p>Correto: I <span class="example-word">need</span> help. <button onclick="playAudio('I need help')" class="audio-link">🔊</button></p>
+                <p>Incorreto: <strike>I am needing help.</strike></p>
+            </div>
+        </section>
+
+        <section id="vocabulario">
+            <h3>Vocabulário da Aula: Atividades em Casa</h3>
+            <div class="table-responsive-wrapper">
+                <table class="vocab-table">
+                    <thead>
+                        <tr>
+                            <th style="width: 20%;">Item (PT)</th>
+                            <th style="width: 25%;">Inglês & Pronúncia</th>
+                            <th style="width: 55%;">Exemplo, Tradução & Áudio</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Cozinhar</td>
+                            <td><span class="example-word">Cooking</span><br><code>/ˈkʊkɪŋ/</code><br><span class="character-portuguese-phonetics">(CÚ-kin)</span></td>
+                            <td>
+                                What are you cooking? <button onclick="playAudio('What are you cooking?')" class="audio-link">🔊</button><br>
+                                <span class="translation-line">O que você está cozinhando?</span>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Limpar</td>
+                            <td><span class="example-word">Cleaning</span><br><code>/ˈkliːnɪŋ/</code><br><span class="character-portuguese-phonetics">(CLÍI-nin)</span></td>
+                            <td>
+                                He is cleaning the bathroom. <button onclick="playAudio('He is cleaning the bathroom')" class="audio-link">🔊</button><br>
+                                <span class="translation-line">Ele está limpando o banheiro.</span>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Assistir TV</td>
+                            <td><span class="example-word">Watching TV</span><br><code>/ˈwɑːtʃɪŋ/</code><br><span class="character-portuguese-phonetics">(UÓ-tchin)</span></td>
+                            <td>
+                                They are watching TV. <button onclick="playAudio('They are watching TV')" class="audio-link">🔊</button><br>
+                                <span class="translation-line">Eles estão assistindo TV.</span>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Falar (telefone)</td>
+                            <td><span class="example-word">Talking</span><br><code>/ˈtɔːkɪŋ/</code><br><span class="character-portuguese-phonetics">(TÓ-kin)</span></td>
+                            <td>
+                                She is talking on the phone. <button onclick="playAudio('She is talking on the phone')" class="audio-link">🔊</button><br>
+                                <span class="translation-line">Ela está falando ao telefone.</span>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Ler</td>
+                            <td><span class="example-word">Reading</span><br><code>/ˈriːdɪŋ/</code><br><span class="character-portuguese-phonetics">(RÍI-din)</span></td>
+                            <td>
+                                What are you reading? <button onclick="playAudio('What are you reading?')" class="audio-link">🔊</button><br>
+                                <span class="translation-line">O que você está lendo?</span>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Estudar</td>
+                            <td><span class="example-word">Studying</span><br><code>/ˈstʌdiɪŋ/</code><br><span class="character-portuguese-phonetics">(STâ-di-in)</span></td>
+                            <td>
+                                The kids are studying. <button onclick="playAudio('The kids are studying')" class="audio-link">🔊</button><br>
+                                <span class="translation-line">As crianças estão estudando.</span>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Trabalhar</td>
+                            <td><span class="example-word">Working</span><br><code>/ˈwɜːrkɪŋ/</code><br><span class="character-portuguese-phonetics">(UÃR-kin)</span></td>
+                            <td>
+                                My dad is working. <button onclick="playAudio('My dad is working')" class="audio-link">🔊</button><br>
+                                <span class="translation-line">Meu pai está trabalhando.</span>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Lavar louça</td>
+                            <td><span class="example-word">Washing dishes</span><br><code>/ˈwɑːʃɪŋ/</code><br><span class="character-portuguese-phonetics">(UÓ-shin)</span></td>
+                            <td>
+                                I am washing the dishes. <button onclick="playAudio('I am washing the dishes')" class="audio-link">🔊</button><br>
+                                <span class="translation-line">Eu estou lavando a louça.</span>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <div class="tarefa-extra">
+            <h4>Tarefa Extra: Reading and Comprehension</h4>
+            <h5>A Typical Saturday Morning</h5>
+            <p>
+                Right now, I am sitting at my kitchen table and looking around. It's a typical Saturday morning at my house, which means it's anything but quiet. I'm trying to study for my exam on Monday, but it's a little difficult to concentrate. My mom is in the kitchen, and she is making pancakes. I can smell them from here; they smell delicious! She is also listening to her favorite music, and she is singing along quite loudly.
+            </p>
+            <p>
+                My dad is in the living room. He is trying to fix the old television. He thinks he can do it himself, but he is making some strange noises, so I'm not sure he is succeeding. Every few minutes, he asks me for a different tool. "Where is the screwdriver?" he is shouting right now. My younger brother, Tom, isn't helping him. Tom is playing a video game on his computer. He is wearing his headphones, but he is still shouting at the screen. "I'm winning! I'm winning!" he keeps yelling.
+            </p>
+            <p>
+                Our dog, Buster, is the only one who is being quiet. He is sleeping peacefully on the rug, right in the middle of all the chaos. He isn't paying attention to the noise or the smell of pancakes. Outside, the sun is shining and the birds are singing. My neighbor, Mrs. Gable, is working in her garden. She is planting new flowers. It looks so peaceful over there. Maybe I should go outside to study. It's clear I'm not getting much done in here! It's funny how everyone is doing their own thing, creating a unique and energetic atmosphere in our home.
+            </p>
+            <hr>
+            <h5>Quiz</h5>
+            <p><strong>Based on the text, what is the narrator thinking of doing because of the situation at home?</strong></p>
+            <ul class="quiz-options">
+                <li>a) Helping their dad fix the television.</li>
+                <li>b) Asking their brother to stop playing video games.</li>
+                <li>c) Going outside to find a quieter place to study.</li>
+                <li>d) Eating the pancakes their mom is making.</li>
+                <li>e) Playing with the dog, Buster, on the rug.</li>
+            </ul>
+        </div>
+
+        <section id="continuar-aprendendo">
+            <h3>Como Continuar Aprendendo?</h3>
+            <div class="nota-gramatical" style="border-left-color: #27ae60; background-color: #e6f7ef;">
+                <h4 style="color:#27ae60;">Dicas para Dominar o Presente Contínuo:</h4>
+                <ul class="exercise-list" style="list-style-type: disc;">
+                    <li><strong>Descreva o Agora:</strong> Olhe ao seu redor. O que as pessoas estão fazendo? Forme frases.</li>
+                    <li><strong>Narrador de Cena:</strong> Assista a um vídeo sem som e narre as ações.</li>
+                    <li><strong>Pergunte e Responda:</strong> Pratique com "What are you doing?".</li>
+                    <li><strong>Atenção aos Verbos de Estado:</strong> Lembre-se que verbos como "know" e "want" não levam "-ing".</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="exercicios">
+            <h3>Exercícios Práticos</h3>
+            <div class="secao-exercicios">
+                <h4>Parte 1: Forme Frases no Presente Contínuo</h4>
+                <ol class="exercise-list">
+                    <li>(I / cook / dinner / now / affirmative) → <span class="fill-in-blank"></span>.</li>
+                    <li>(She / not / watch / TV / negative) → <span class="fill-in-blank"></span>.</li>
+                    <li>(They / study / for the exam / interrogative) → <span class="fill-in-blank"></span>?</li>
+                    <li>(He / clean / his room / at the moment / affirmative) → <span class="fill-in-blank"></span>.</li>
+                    <li>(We / not / play / video games / negative) → <span class="fill-in-blank"></span>.</li>
+                    <li>(What / you / do / interrogative) → <span class="fill-in-blank"></span>?</li>
+                </ol>
+
+                <h4>Parte 2: Presente Simples ou Contínuo?</h4>
+                <ol class="exercise-list">
+                    <li>Listen! The baby <span class="fill-in-blank"></span> (cry / is crying).</li>
+                    <li>She usually <span class="fill-in-blank"></span> (walk / is walking) to work.</li>
+                    <li>I <span class="fill-in-blank"></span> (not / understand / am not understanding) this exercise right now.</li>
+                    <li>They <span class="fill-in-blank"></span> (watch / are watching) a movie at the moment.</li>
+                    <li>He <span class="fill-in-blank"></span> (cook / is cooking) dinner every Friday.</li>
+                    <li>What <span class="fill-in-blank"></span> (you / read / are you reading) now?</li>
+                </ol>
+            </div>
+        </section>
+
+        <section id="gabarito-aula">
+            <div class="secao-gabarito">
+                <h4>Gabarito das Questões</h4>
+                <p><strong>Tarefa Extra (Quiz):</strong> A resposta correta é a letra <strong>C</strong>.</p>
+                <p><strong>Parte 1:</strong> 1. I am cooking dinner now. 2. She isn't watching TV. 3. Are they studying for the exam? 4. He is cleaning his room. 5. We aren't playing video games. 6. What are you doing?</p>
+                <p><strong>Parte 2:</strong> 1. is crying 2. walks 3. don't understand (verbo de estado) 4. are watching 5. cooks 6. are you reading</p>
+            </div>
+        </section>
+
+        <section id="conclusao">
+            <h3>Conclusão</h3>
+            <p>Excelente trabalho! Agora você sabe usar o Presente Contínuo para descrever ações em andamento e entende a diferença para o Presente Simples.</p>
+            <p>Na próxima aula (Aula 9), aprenderemos a usar <strong>Adjetivos</strong> para descrever pessoas e lugares!</p>
+        </section>
+
+        <!-- Menu Inferior -->
+        <div class="nav-menu">
+            <a href="https://espaco-liberdade.github.io/inglesipa/" class="btn-menu">⬅ Voltar ao Menu</a>
+        </div>
+    </div>
+
+    <script>
+        function playAudio(text) {
+            if ('speechSynthesis' in window) {
+                window.speechSynthesis.cancel();
+                const utterance = new SpeechSynthesisUtterance(text);
+                utterance.lang = 'en-US';
+                utterance.rate = 0.85;
+                window.speechSynthesis.speak(utterance);
+            } else {
+                alert("Seu navegador não suporta a tecnologia de áudio.");
+            }
+        }
+    </script>
+</body>
+</html>
